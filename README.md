@@ -1,4 +1,15 @@
-# Getting Started with Create React App
+# Metro App
+
+React application with navigation implemented by React Router.
+
+## Local development
+
+```bash
+npm ci
+npm start
+```
+
+Routes: `/` (Home), `/About`, `/Services`, `/contact` and `/faq`. The route definitions are in `src/App.js`.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
